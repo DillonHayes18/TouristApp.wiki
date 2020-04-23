@@ -1,0 +1,1 @@
+The login page allows the user to login and stores their info and only allows emails to be entered and censors password.
