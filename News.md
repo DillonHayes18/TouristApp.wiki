@@ -1,0 +1,1 @@
+The news page similar to the weather page takes in data from newsapi.org and displays the top stories from Ireland.
