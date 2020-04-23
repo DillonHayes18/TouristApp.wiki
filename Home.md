@@ -7,3 +7,5 @@ from accross the country as well as a simple login/register and forgot password 
 Information about galway taken from wikipedia: https://en.wikipedia.org/wiki/Galway
 
 The home page simply contains some information about Galway and contains a sidemenu with navigation to my other pages.
+
+All pages follow a color and layout scheme and in web browser the burger menu will appear if window is collapsed.
