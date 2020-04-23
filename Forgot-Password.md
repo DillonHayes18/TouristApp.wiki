@@ -1,0 +1,1 @@
+This site just allows the user to enter their details in order to retrieve a new password
