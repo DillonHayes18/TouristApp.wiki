@@ -1,0 +1,1 @@
+The register page allows the user to register an account for the site.
